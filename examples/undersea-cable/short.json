@@ -1,0 +1,287 @@
+{
+  "title": "How the internet crosses oceans",
+  "fps": 24,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "voice": "en-US-AndrewNeural",
+  "music": null,
+  "sources": [
+    "TeleGeography, 'Do Submarine Cables Account For Over 99% of Intercontinental Data Traffic?' (2023): https://blog.telegeography.com/2023-mythbusting-part-3",
+    "World Economic Forum, cables are about as thick as a garden hose: https://www.weforum.org/stories/emerging-technologies/how-can-we-protect-the-internets-undersea-cables/"
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "template": "globe_routes",
+      "seconds": 6,
+      "voiceover": "Over ninety-nine percent of the data that crosses an ocean never touches a satellite.",
+      "title": {
+        "text": "How the internet\ncrosses oceans",
+        "from": 0.0,
+        "to": 2.6
+      },
+      "stat": {
+        "big": "99%+",
+        "small": "of intercontinental data",
+        "from": 2.8,
+        "to": 5.8
+      },
+      "params": {
+        "face": [
+          40,
+          -35
+        ],
+        "spin": 18,
+        "routes": [
+          {
+            "from": [
+              40.7,
+              -74.0
+            ],
+            "to": [
+              51.5,
+              -0.1
+            ]
+          },
+          {
+            "from": [
+              40.7,
+              -74.0
+            ],
+            "to": [
+              43.3,
+              -3.0
+            ]
+          },
+          {
+            "from": [
+              25.8,
+              -80.2
+            ],
+            "to": [
+              -23.0,
+              -43.2
+            ]
+          },
+          {
+            "from": [
+              51.5,
+              -0.1
+            ],
+            "to": [
+              6.5,
+              3.4
+            ]
+          },
+          {
+            "from": [
+              43.3,
+              -3.0
+            ],
+            "to": [
+              14.7,
+              -17.4
+            ]
+          },
+          {
+            "from": [
+              38.7,
+              -9.1
+            ],
+            "to": [
+              -33.9,
+              18.4
+            ]
+          }
+        ],
+        "places": [
+          {
+            "name": "New York",
+            "at": [
+              40.7,
+              -74.0
+            ]
+          },
+          {
+            "name": "London",
+            "at": [
+              51.5,
+              -0.1
+            ]
+          }
+        ]
+      },
+      "labels": [
+        {
+          "anchor": "New York",
+          "text": "New York",
+          "from": 1.2,
+          "to": 5.8
+        },
+        {
+          "anchor": "London",
+          "text": "London",
+          "from": 1.6,
+          "to": 5.8
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "template": "layered_cutaway",
+      "seconds": 8,
+      "voiceover": "It runs through cables on the sea floor, about as thick as a garden hose. Peel one open: a plastic jacket, a copper sheath that carries power, steel wires for strength, and in the middle, glass fibres as thin as a hair.",
+      "params": {
+        "setting": "seabed",
+        "length": 6,
+        "step": 0.6,
+        "peel_at": 0.8,
+        "peel_each": 1.1,
+        "layers": [
+          {
+            "name": "Plastic jacket",
+            "color": "dark",
+            "radius": 0.3,
+            "kind": "tube",
+            "rough": 0.5
+          },
+          {
+            "name": "Copper sheath",
+            "color": "copper",
+            "radius": 0.24,
+            "kind": "tube",
+            "metal": 1.0,
+            "rough": 0.3
+          },
+          {
+            "name": "Steel wires",
+            "color": "steel",
+            "radius": 0.21,
+            "kind": "wires",
+            "count": 18,
+            "metal": 1.0,
+            "rough": 0.3
+          },
+          {
+            "name": "Steel tube",
+            "color": "steel",
+            "radius": 0.11,
+            "kind": "tube",
+            "metal": 1.0,
+            "rough": 0.25,
+            "label": false
+          },
+          {
+            "name": "Glass fibres",
+            "radius": 0.08,
+            "kind": "fibers",
+            "count": 8
+          }
+        ],
+        "print": "SUBMARINE CABLE  LW  17 mm  2026"
+      },
+      "labels": [
+        {
+          "anchor": "Plastic jacket",
+          "text": "Plastic jacket",
+          "from": 1.0,
+          "to": 3.0
+        },
+        {
+          "anchor": "Copper sheath",
+          "text": "Copper sheath (power)",
+          "from": 2.2,
+          "to": 4.2
+        },
+        {
+          "anchor": "Steel wires",
+          "text": "Steel wires (strength)",
+          "from": 3.4,
+          "to": 5.6
+        },
+        {
+          "anchor": "Glass fibres",
+          "text": "Glass fibres",
+          "from": 4.8,
+          "to": 8.0
+        }
+      ],
+      "stat": {
+        "big": "≈ hose",
+        "small": "thick, on the sea floor",
+        "from": 0.4,
+        "to": 2.4
+      }
+    },
+    {
+      "id": "s3",
+      "template": "exploded_stack",
+      "seconds": 6,
+      "voiceover": "Light pulses in those fibres end up as the message on your screen.",
+      "params": {
+        "size": [
+          1.4,
+          2.8
+        ],
+        "gap": 0.6,
+        "explode_at": 0.6,
+        "parts": [
+          {
+            "name": "Screen",
+            "color": "white",
+            "thickness": 0.05,
+            "kind": "slab",
+            "screen": true
+          },
+          {
+            "name": "Frame",
+            "color": "steel",
+            "thickness": 0.12,
+            "kind": "frame"
+          },
+          {
+            "name": "Logic board",
+            "color": "pcb",
+            "thickness": 0.04,
+            "kind": "board"
+          },
+          {
+            "name": "Battery",
+            "color": "dark",
+            "thickness": 0.1,
+            "kind": "battery"
+          },
+          {
+            "name": "Back",
+            "color": "panel",
+            "thickness": 0.06,
+            "kind": "back"
+          }
+        ],
+        "setting": "street"
+      },
+      "labels": [
+        {
+          "anchor": "Screen",
+          "text": "Screen",
+          "from": 2.2,
+          "to": 6.0
+        },
+        {
+          "anchor": "Logic board",
+          "text": "Modem + chips",
+          "from": 2.6,
+          "to": 6.0
+        },
+        {
+          "anchor": "Battery",
+          "text": "Battery",
+          "from": 3.0,
+          "to": 6.0
+        }
+      ]
+    }
+  ]
+}
