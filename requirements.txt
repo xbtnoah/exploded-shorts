@@ -1,0 +1,5 @@
+Pillow>=10
+edge-tts>=6
+numpy>=1.24          # only to regenerate assets/sfx (tools/sfx.py)
+# optional: run Blender from plain Python instead of the blender binary
+# bpy>=4.2
