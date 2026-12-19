@@ -1,0 +1,240 @@
+{
+  "title": "How Wi-Fi actually works",
+  "format": "shorts",
+  "fps": 24,
+  "voice": "en-US-AndrewNeural",
+  "sources": [
+    "Wi-Fi bands 2.4 / 5 / 6 GHz: Wi-Fi Alliance, https://www.wi-fi.org/discover-wi-fi/wi-fi-6e",
+    "Microwave ovens run at about 2.45 GHz: FCC, https://www.fcc.gov/engineering-technology/electromagnetic-compatibility-division/radio-frequency-safety/faq/rf-safety",
+    "Radio waves are electromagnetic waves and travel at the speed of light (~300,000 km/s): NASA, https://science.nasa.gov/ems/05_radiowaves/"
+  ],
+  "shots": [
+    {
+      "id": "w1",
+      "template": "signal_waves",
+      "seconds": 6,
+      "say": "Your Wi-Fi router is basically a tiny radio station, shouting into every room.",
+      "params": {
+        "setting": "room",
+        "source": "router",
+        "source_at": [
+          0.5,
+          0.5,
+          0.75
+        ],
+        "distance": 5.2,
+        "orbit": [
+          -55,
+          -80
+        ],
+        "receivers": [
+          {
+            "name": "Phone",
+            "at": [
+              -1.1,
+              -0.3,
+              0.03
+            ],
+            "kind": "phone"
+          },
+          {
+            "name": "Laptop",
+            "at": [
+              -1.4,
+              2.0,
+              0.6
+            ],
+            "kind": "laptop"
+          }
+        ]
+      },
+      "title": "How Wi-Fi\nactually works",
+      "labels": [
+        {
+          "anchor": "Source",
+          "text": "Router",
+          "from": 2.6
+        },
+        {
+          "anchor": "Phone",
+          "text": "Your phone",
+          "from": 3.6
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "template": "signal_waves",
+      "seconds": 5,
+      "say": "Inside, a chip turns your data into radio waves, and an amplifier pushes them out through the antennas.",
+      "params": {
+        "setting": "room",
+        "source": "router",
+        "source_at": [
+          0.5,
+          0.5,
+          0.75
+        ],
+        "distance": 1.8,
+        "orbit": [
+          -80,
+          -105
+        ],
+        "receivers": [],
+        "target": [
+          0.5,
+          0.5,
+          0.72
+        ],
+        "height": 0.8,
+        "lens": 40,
+        "fstop": 2.0,
+        "packets": 0
+      },
+      "labels": [
+        {
+          "anchor": "Chip",
+          "text": "Wi-Fi chip",
+          "from": 1.6
+        },
+        {
+          "anchor": "Amplifier",
+          "text": "Amplifier",
+          "from": 2.4
+        },
+        {
+          "anchor": "Antenna",
+          "text": "Antennas",
+          "from": 3.2
+        }
+      ],
+      "stat": {
+        "big": "2.4 · 5 · 6 GHz",
+        "small": "the same kind of radio as a microwave",
+        "from": 0.6
+      }
+    },
+    {
+      "id": "w3",
+      "template": "signal_waves",
+      "seconds": 5,
+      "say": "The waves spread out at the speed of light, through the air, the sofa, even the walls, until they hit your phone.",
+      "params": {
+        "setting": "room",
+        "source": "router",
+        "source_at": [
+          0.5,
+          0.5,
+          0.75
+        ],
+        "distance": 1.3,
+        "orbit": [
+          -120,
+          -95
+        ],
+        "receivers": [
+          {
+            "name": "Phone",
+            "at": [
+              -1.1,
+              -0.3,
+              0.03
+            ],
+            "kind": "phone"
+          },
+          {
+            "name": "Laptop",
+            "at": [
+              -1.4,
+              2.0,
+              0.6
+            ],
+            "kind": "laptop"
+          }
+        ],
+        "target": [
+          -1.1,
+          -0.3,
+          0.05
+        ],
+        "height": 0.6,
+        "lens": 40,
+        "fstop": 2.0,
+        "packets": 0
+      },
+      "labels": [
+        {
+          "anchor": "Phone",
+          "text": "Your phone",
+          "from": 1.4
+        }
+      ],
+      "stat": {
+        "big": "300,000 km/s",
+        "small": "radio waves travel at the speed of light",
+        "from": 2.2
+      }
+    },
+    {
+      "id": "w4",
+      "template": "exploded_stack",
+      "seconds": 5,
+      "say": "Inside the phone, a tiny chip on the logic board turns those waves back into your video.",
+      "params": {
+        "size": [
+          1.4,
+          2.8
+        ],
+        "gap": 0.6,
+        "explode_at": 0.6,
+        "parts": [
+          {
+            "name": "Screen",
+            "color": "dark",
+            "thickness": 0.05,
+            "kind": "slab",
+            "screen": true
+          },
+          {
+            "name": "Frame",
+            "color": "steel",
+            "thickness": 0.12,
+            "kind": "frame"
+          },
+          {
+            "name": "Logic board",
+            "color": "pcb",
+            "thickness": 0.04,
+            "kind": "board"
+          },
+          {
+            "name": "Battery",
+            "color": "dark",
+            "thickness": 0.1,
+            "kind": "battery"
+          },
+          {
+            "name": "Back",
+            "color": "panel",
+            "thickness": 0.06,
+            "kind": "back"
+          }
+        ],
+        "setting": "room"
+      },
+      "labels": [
+        {
+          "anchor": "Logic board",
+          "text": "Wi-Fi + Bluetooth chip",
+          "from": 1.8
+        },
+        {
+          "anchor": "Battery",
+          "text": "Battery",
+          "from": 2.6
+        }
+      ]
+    }
+  ],
+  "sfx": false
+}
