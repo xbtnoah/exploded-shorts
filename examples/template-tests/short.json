@@ -1,0 +1,146 @@
+{
+  "title": "Template smoke tests",
+  "fps": 24,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "shots": [
+    {
+      "id": "mech",
+      "template": "mechanism",
+      "seconds": 4,
+      "params": {
+        "target": [
+          0.2,
+          0,
+          1.0
+        ],
+        "distance": 6.0,
+        "parts": [
+          {
+            "kind": "gear",
+            "name": "Drive gear",
+            "at": [
+              -0.9,
+              0,
+              1.6
+            ],
+            "teeth": 24,
+            "r": 0.8,
+            "speed": 0.3
+          },
+          {
+            "kind": "gear",
+            "name": "Driven gear",
+            "at": [
+              0.32,
+              0,
+              1.6
+            ],
+            "teeth": 12,
+            "r": 0.42,
+            "speed": -0.6,
+            "colour": "accent2"
+          },
+          {
+            "kind": "piston",
+            "name": "Piston",
+            "at": [
+              1.6,
+              0,
+              0.4
+            ],
+            "bore": 0.45,
+            "stroke": 0.6,
+            "speed": 1.0
+          },
+          {
+            "kind": "fan",
+            "name": "Fan",
+            "at": [
+              -1.0,
+              0.2,
+              0.5
+            ],
+            "r": 0.45,
+            "blades": 5,
+            "speed": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "terrain",
+      "template": "terrain_section",
+      "seconds": 4,
+      "params": {
+        "pocket": {
+          "name": "Oil",
+          "kind": "oil",
+          "at": [
+            1.0,
+            4.0
+          ],
+          "r": 1.2
+        },
+        "well": {
+          "name": "Well",
+          "x": 0.6,
+          "depth": 4.0
+        }
+      }
+    },
+    {
+      "id": "orbit",
+      "template": "orbits",
+      "seconds": 4,
+      "params": {
+        "satellites": [
+          {
+            "name": "GPS sat",
+            "radius": 3.6,
+            "incl": 55,
+            "node": 0,
+            "phase": 0.08,
+            "period": 10
+          },
+          {
+            "name": "Sat 2",
+            "radius": 3.6,
+            "incl": 55,
+            "node": 120,
+            "phase": 0.3,
+            "period": 10
+          },
+          {
+            "name": "Sat 3",
+            "radius": 3.6,
+            "incl": 55,
+            "node": 240,
+            "phase": 0.6,
+            "period": 10
+          }
+        ],
+        "beams": [
+          {
+            "from": "GPS sat",
+            "to": [
+              48,
+              15
+            ]
+          }
+        ],
+        "places": [
+          {
+            "name": "You",
+            "at": [
+              48,
+              15
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
