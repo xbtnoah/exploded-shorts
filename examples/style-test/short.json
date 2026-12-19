@@ -1,0 +1,10 @@
+{
+  "title": "Style test",
+  "fps": 24,
+  "resolution": [1080, 1920],
+  "shots": [
+    {"id": "router", "template": "custom", "seconds": 4,
+     "params": {"script": "router_scene.py"},
+     "labels": [{"anchor": "Amplifier", "text": "Amplifier", "from": 1.6, "to": 4}]}
+  ]
+}
